@@ -1,6 +1,7 @@
 /* Lithocoon — i18n (fr = défaut inline ; 8 langues traduites). Généré. */
 window.I18N = {
 "en": {
+"store.count": "downloads",
 "nav.home": "Home",
 "nav.features": "Features",
 "nav.guide": "Guide",
@@ -201,6 +202,7 @@ window.I18N = {
 "ver.sub": "The details of every Lithocoon update. This changelog is also available in the app (Settings → Version details)."
 },
 "de": {
+"store.count": "Downloads",
 "nav.home": "Startseite",
 "nav.features": "Funktionen",
 "nav.guide": "Anleitung",
@@ -401,6 +403,7 @@ window.I18N = {
 "ver.sub": "Die Details zu jedem Lithocoon-Update. Dieser Verlauf ist auch in der App verfügbar (Einstellungen → Versionsdetails)."
 },
 "it": {
+"store.count": "download",
 "nav.home": "Home",
 "nav.features": "Funzioni",
 "nav.guide": "Guida",
@@ -601,6 +604,7 @@ window.I18N = {
 "ver.sub": "I dettagli di ogni aggiornamento di Lithocoon. Questo registro è disponibile anche nell'app (Impostazioni → Dettagli versioni)."
 },
 "pt": {
+"store.count": "transferências",
 "nav.home": "Início",
 "nav.features": "Funcionalidades",
 "nav.guide": "Guia",
@@ -801,6 +805,7 @@ window.I18N = {
 "ver.sub": "Os detalhes de cada atualização do Lithocoon. Este registo também está disponível na app (Definições → Detalhes das versões)."
 },
 "es": {
+"store.count": "descargas",
 "nav.home": "Inicio",
 "nav.features": "Funciones",
 "nav.guide": "Guía",
@@ -1001,6 +1006,7 @@ window.I18N = {
 "ver.sub": "Los detalles de cada actualización de Lithocoon. Este registro también está disponible en la app (Ajustes → Detalles de versiones)."
 },
 "sv": {
+"store.count": "nedladdningar",
 "nav.home": "Hem",
 "nav.features": "Funktioner",
 "nav.guide": "Guide",
@@ -1201,6 +1207,7 @@ window.I18N = {
 "ver.sub": "Detaljerna för varje Lithocoon-uppdatering. Denna logg finns även i appen (Inställningar → Versionsdetaljer)."
 },
 "no": {
+"store.count": "nedlastinger",
 "nav.home": "Hjem",
 "nav.features": "Funksjoner",
 "nav.guide": "Veiledning",
@@ -1401,6 +1408,7 @@ window.I18N = {
 "ver.sub": "Detaljene for hver Lithocoon-oppdatering. Denne loggen er også tilgjengelig i appen (Innstillinger → Versjonsdetaljer)."
 },
 "fi": {
+"store.count": "latausta",
 "nav.home": "Etusivu",
 "nav.features": "Toiminnot",
 "nav.guide": "Opas",
